@@ -17,7 +17,7 @@ I turn messy business data into dashboards and decisions. I have 3+ years of exp
 
 ## Find me
 - 💼 [LinkedIn](https://www.linkedin.com/in/reshmashaik-369099216)
-- 🌐 [Portfolio](https://claude.ai/artifact/MZyzPgmX6uGMbctqnV4Mxr)
+- 🌐 [Portfolio]((https://reshmask1596-sys.github.io))
 - 📧 reshmask1596@gmail.com
 
 *Currently open to Data Analyst, BI Analyst and SAP reporting roles.*
